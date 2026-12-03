@@ -3758,7 +3758,7 @@ white-space: pre-line;
      color: transparent !important;
 }
  #zrl-frame-root .streak-details-page .zrl-page__breadcrumbs .zrl-breadcrumb__item button:not([disabled]) .zrl-button__label::after {
-     content: "Home" !important;
+     content: "Inicio" !important;
      font-size: 14px !important;
      line-height: 1.4 !important;
      font-weight: 400 !important;
@@ -3779,7 +3779,7 @@ white-space: pre-line;
      color: transparent !important;
 }
  #zrl-frame-root .streak-details-page .zrl-page__breadcrumbs .zrl-breadcrumb__item button:not([disabled]) .zrl-button__label::after {
-     content: "Home" !important;
+     content: "Inicio" !important;
      font-size: 14px !important;
      line-height: 1.4 !important;
      font-weight: 400 !important;
@@ -7658,7 +7658,7 @@ white-space: pre-line;
      color: transparent !important;
 }
  #zrl-frame-root .streak-details-page .zrl-page__breadcrumbs .zrl-breadcrumb__item button:not([disabled]) .zrl-button__label::after {
-     content: "Home" !important;
+     content: "Inicio" !important;
      font-size: 14px !important;
      line-height: 1.4 !important;
      font-weight: 400 !important;
@@ -7679,7 +7679,7 @@ white-space: pre-line;
      color: transparent !important;
 }
  #zrl-frame-root .streak-details-page .zrl-page__breadcrumbs .zrl-breadcrumb__item button:not([disabled]) .zrl-button__label::after {
-     content: "Home" !important;
+     content: "Inicio" !important;
      font-size: 14px !important;
      line-height: 1.4 !important;
      font-weight: 400 !important;
@@ -8066,7 +8066,19 @@ Expires {MonthAbbrev DD}" !important; */
     [data-perk_id="6a5f55e7cf45afa703fbcbe7"],
     [data-perk_id="6a5f55e7cf45afa703fbcbe8"],
     [data-perk_id="6a5f55e7cf45afa703fbcbe5"],
-    [data-perk_id="6a5f55e7cf45afa703fbcbe6"]
+    [data-perk_id="6a5f55e7cf45afa703fbcbe6"],
+    [data-perk_id="6a438c6724e7237b6f42cd32"],
+    [data-perk_id="6a438c6724e7237b6f42cd33"],
+    [data-perk_id="6a438c6724e7237b6f42cd34"],
+    [data-perk_id="6a438c6724e7237b6f42cd35"],
+    [data-perk_id="6a58a3775e5dfcaee905c741"],
+    [data-perk_id="6a58a3de35aa250e844c5b04"],
+    [data-perk_id="6a58a50acd99bae37305c73c"],
+    [data-perk_id="6a58a5fcb3a8e482594c5b05"],
+    [data-perk_id="6a438c6724e7237b6f42cd2f"],
+    [data-perk_id="6a438c6724e7237b6f42cd2e"],
+    [data-perk_id="6a589f195e5dfcaee905c73c"],
+    [data-perk_id="6a589f8d5e5dfcaee905c73e"]
 ) > .perk-details__image {
     display: block !important;
 }
@@ -8085,7 +8097,19 @@ Expires {MonthAbbrev DD}" !important; */
     [data-perk_id="6a5f55e7cf45afa703fbcbe7"],
     [data-perk_id="6a5f55e7cf45afa703fbcbe8"],
     [data-perk_id="6a5f55e7cf45afa703fbcbe5"],
-    [data-perk_id="6a5f55e7cf45afa703fbcbe6"]
+    [data-perk_id="6a5f55e7cf45afa703fbcbe6"],
+    [data-perk_id="6a438c6724e7237b6f42cd32"],
+    [data-perk_id="6a438c6724e7237b6f42cd33"],
+    [data-perk_id="6a438c6724e7237b6f42cd34"],
+    [data-perk_id="6a438c6724e7237b6f42cd35"],
+    [data-perk_id="6a58a3775e5dfcaee905c741"],
+    [data-perk_id="6a58a3de35aa250e844c5b04"],
+    [data-perk_id="6a58a50acd99bae37305c73c"],
+    [data-perk_id="6a58a5fcb3a8e482594c5b05"],
+    [data-perk_id="6a438c6724e7237b6f42cd2f"],
+    [data-perk_id="6a438c6724e7237b6f42cd2e"],
+    [data-perk_id="6a589f195e5dfcaee905c73c"],
+    [data-perk_id="6a589f8d5e5dfcaee905c73e"]
 )::before {
     content: "RECOMPENSA POR RACHA";
     position: absolute;
@@ -8114,7 +8138,19 @@ Expires {MonthAbbrev DD}" !important; */
     [data-perk_id="6a5f55e7cf45afa703fbcbe7"],
     [data-perk_id="6a5f55e7cf45afa703fbcbe8"],
     [data-perk_id="6a5f55e7cf45afa703fbcbe5"],
-    [data-perk_id="6a5f55e7cf45afa703fbcbe6"]
+    [data-perk_id="6a5f55e7cf45afa703fbcbe6"],
+    [data-perk_id="6a438c6724e7237b6f42cd32"],
+    [data-perk_id="6a438c6724e7237b6f42cd33"],
+    [data-perk_id="6a438c6724e7237b6f42cd34"],
+    [data-perk_id="6a438c6724e7237b6f42cd35"],
+    [data-perk_id="6a58a3775e5dfcaee905c741"],
+    [data-perk_id="6a58a3de35aa250e844c5b04"],
+    [data-perk_id="6a58a50acd99bae37305c73c"],
+    [data-perk_id="6a58a5fcb3a8e482594c5b05"],
+    [data-perk_id="6a438c6724e7237b6f42cd2f"],
+    [data-perk_id="6a438c6724e7237b6f42cd2e"],
+    [data-perk_id="6a589f195e5dfcaee905c73c"],
+    [data-perk_id="6a589f8d5e5dfcaee905c73e"]
 ) .perk-details__footer:empty::after {
     content: "Obtén ahora" !important;
 }
@@ -8134,7 +8170,19 @@ Expires {MonthAbbrev DD}" !important; */
         [data-perk_id="6a5f55e7cf45afa703fbcbe7"],
         [data-perk_id="6a5f55e7cf45afa703fbcbe8"],
         [data-perk_id="6a5f55e7cf45afa703fbcbe5"],
-        [data-perk_id="6a5f55e7cf45afa703fbcbe6"]
+        [data-perk_id="6a5f55e7cf45afa703fbcbe6"],
+        [data-perk_id="6a438c6724e7237b6f42cd32"],
+        [data-perk_id="6a438c6724e7237b6f42cd33"],
+        [data-perk_id="6a438c6724e7237b6f42cd34"],
+        [data-perk_id="6a438c6724e7237b6f42cd35"],
+        [data-perk_id="6a58a3775e5dfcaee905c741"],
+        [data-perk_id="6a58a3de35aa250e844c5b04"],
+        [data-perk_id="6a58a50acd99bae37305c73c"],
+        [data-perk_id="6a58a5fcb3a8e482594c5b05"],
+        [data-perk_id="6a438c6724e7237b6f42cd2f"],
+        [data-perk_id="6a438c6724e7237b6f42cd2e"],
+        [data-perk_id="6a589f195e5dfcaee905c73c"],
+        [data-perk_id="6a589f8d5e5dfcaee905c73e"]
     )::before {
         top: 20px !important;
     }
@@ -8154,7 +8202,19 @@ Expires {MonthAbbrev DD}" !important; */
         [data-perk_id="6a5f55e7cf45afa703fbcbe7"],
         [data-perk_id="6a5f55e7cf45afa703fbcbe8"],
         [data-perk_id="6a5f55e7cf45afa703fbcbe5"],
-        [data-perk_id="6a5f55e7cf45afa703fbcbe6"]
+        [data-perk_id="6a5f55e7cf45afa703fbcbe6"],
+        [data-perk_id="6a438c6724e7237b6f42cd32"],
+        [data-perk_id="6a438c6724e7237b6f42cd33"],
+        [data-perk_id="6a438c6724e7237b6f42cd34"],
+        [data-perk_id="6a438c6724e7237b6f42cd35"],
+        [data-perk_id="6a58a3775e5dfcaee905c741"],
+        [data-perk_id="6a58a3de35aa250e844c5b04"],
+        [data-perk_id="6a58a50acd99bae37305c73c"],
+        [data-perk_id="6a58a5fcb3a8e482594c5b05"],
+        [data-perk_id="6a438c6724e7237b6f42cd2f"],
+        [data-perk_id="6a438c6724e7237b6f42cd2e"],
+        [data-perk_id="6a589f195e5dfcaee905c73c"],
+        [data-perk_id="6a589f8d5e5dfcaee905c73e"]
     )::before {
         top: 420px !important;
         font-size: 14px !important;
@@ -8172,7 +8232,19 @@ Expires {MonthAbbrev DD}" !important; */
         [data-perk_id="6a5f55e7cf45afa703fbcbe7"],
         [data-perk_id="6a5f55e7cf45afa703fbcbe8"],
         [data-perk_id="6a5f55e7cf45afa703fbcbe5"],
-        [data-perk_id="6a5f55e7cf45afa703fbcbe6"]
+        [data-perk_id="6a5f55e7cf45afa703fbcbe6"],
+        [data-perk_id="6a438c6724e7237b6f42cd32"],
+        [data-perk_id="6a438c6724e7237b6f42cd33"],
+        [data-perk_id="6a438c6724e7237b6f42cd34"],
+        [data-perk_id="6a438c6724e7237b6f42cd35"],
+        [data-perk_id="6a58a3775e5dfcaee905c741"],
+        [data-perk_id="6a58a3de35aa250e844c5b04"],
+        [data-perk_id="6a58a50acd99bae37305c73c"],
+        [data-perk_id="6a58a5fcb3a8e482594c5b05"],
+        [data-perk_id="6a438c6724e7237b6f42cd2f"],
+        [data-perk_id="6a438c6724e7237b6f42cd2e"],
+        [data-perk_id="6a589f195e5dfcaee905c73c"],
+        [data-perk_id="6a589f8d5e5dfcaee905c73e"]
     ) > .perk-details__image {
         height: 404px;
         max-height: 404px;
@@ -8191,7 +8263,19 @@ Expires {MonthAbbrev DD}" !important; */
         [data-perk_id="6a5f55e7cf45afa703fbcbe7"],
         [data-perk_id="6a5f55e7cf45afa703fbcbe8"],
         [data-perk_id="6a5f55e7cf45afa703fbcbe5"],
-        [data-perk_id="6a5f55e7cf45afa703fbcbe6"]
+        [data-perk_id="6a5f55e7cf45afa703fbcbe6"],
+        [data-perk_id="6a438c6724e7237b6f42cd32"],
+        [data-perk_id="6a438c6724e7237b6f42cd33"],
+        [data-perk_id="6a438c6724e7237b6f42cd34"],
+        [data-perk_id="6a438c6724e7237b6f42cd35"],
+        [data-perk_id="6a58a3775e5dfcaee905c741"],
+        [data-perk_id="6a58a3de35aa250e844c5b04"],
+        [data-perk_id="6a58a50acd99bae37305c73c"],
+        [data-perk_id="6a58a5fcb3a8e482594c5b05"],
+        [data-perk_id="6a438c6724e7237b6f42cd2f"],
+        [data-perk_id="6a438c6724e7237b6f42cd2e"],
+        [data-perk_id="6a589f195e5dfcaee905c73c"],
+        [data-perk_id="6a589f8d5e5dfcaee905c73e"]
     ) .perk-details__footer {
         text-align: left;
     }
@@ -8208,7 +8292,19 @@ Expires {MonthAbbrev DD}" !important; */
         [data-perk_id="6a5f55e7cf45afa703fbcbe7"],
         [data-perk_id="6a5f55e7cf45afa703fbcbe8"],
         [data-perk_id="6a5f55e7cf45afa703fbcbe5"],
-        [data-perk_id="6a5f55e7cf45afa703fbcbe6"]
+        [data-perk_id="6a5f55e7cf45afa703fbcbe6"],
+        [data-perk_id="6a438c6724e7237b6f42cd32"],
+        [data-perk_id="6a438c6724e7237b6f42cd33"],
+        [data-perk_id="6a438c6724e7237b6f42cd34"],
+        [data-perk_id="6a438c6724e7237b6f42cd35"],
+        [data-perk_id="6a58a3775e5dfcaee905c741"],
+        [data-perk_id="6a58a3de35aa250e844c5b04"],
+        [data-perk_id="6a58a50acd99bae37305c73c"],
+        [data-perk_id="6a58a5fcb3a8e482594c5b05"],
+        [data-perk_id="6a438c6724e7237b6f42cd2f"],
+        [data-perk_id="6a438c6724e7237b6f42cd2e"],
+        [data-perk_id="6a589f195e5dfcaee905c73c"],
+        [data-perk_id="6a589f8d5e5dfcaee905c73e"]
     ) .perk-details__footer .zrl-button_base {
         width: 165px;
     }
@@ -8229,7 +8325,19 @@ Expires {MonthAbbrev DD}" !important; */
         [data-perk_id="6a5f55e7cf45afa703fbcbe7"],
         [data-perk_id="6a5f55e7cf45afa703fbcbe8"],
         [data-perk_id="6a5f55e7cf45afa703fbcbe5"],
-        [data-perk_id="6a5f55e7cf45afa703fbcbe6"]
+        [data-perk_id="6a5f55e7cf45afa703fbcbe6"],
+        [data-perk_id="6a438c6724e7237b6f42cd32"],
+        [data-perk_id="6a438c6724e7237b6f42cd33"],
+        [data-perk_id="6a438c6724e7237b6f42cd34"],
+        [data-perk_id="6a438c6724e7237b6f42cd35"],
+        [data-perk_id="6a58a3775e5dfcaee905c741"],
+        [data-perk_id="6a58a3de35aa250e844c5b04"],
+        [data-perk_id="6a58a50acd99bae37305c73c"],
+        [data-perk_id="6a58a5fcb3a8e482594c5b05"],
+        [data-perk_id="6a438c6724e7237b6f42cd2f"],
+        [data-perk_id="6a438c6724e7237b6f42cd2e"],
+        [data-perk_id="6a589f195e5dfcaee905c73c"],
+        [data-perk_id="6a589f8d5e5dfcaee905c73e"]
     ) {
         display: flex !important;
         flex-direction: row-reverse !important;
@@ -8252,7 +8360,19 @@ Expires {MonthAbbrev DD}" !important; */
         [data-perk_id="6a5f55e7cf45afa703fbcbe7"],
         [data-perk_id="6a5f55e7cf45afa703fbcbe8"],
         [data-perk_id="6a5f55e7cf45afa703fbcbe5"],
-        [data-perk_id="6a5f55e7cf45afa703fbcbe6"]
+        [data-perk_id="6a5f55e7cf45afa703fbcbe6"],
+        [data-perk_id="6a438c6724e7237b6f42cd32"],
+        [data-perk_id="6a438c6724e7237b6f42cd33"],
+        [data-perk_id="6a438c6724e7237b6f42cd34"],
+        [data-perk_id="6a438c6724e7237b6f42cd35"],
+        [data-perk_id="6a58a3775e5dfcaee905c741"],
+        [data-perk_id="6a58a3de35aa250e844c5b04"],
+        [data-perk_id="6a58a50acd99bae37305c73c"],
+        [data-perk_id="6a58a5fcb3a8e482594c5b05"],
+        [data-perk_id="6a438c6724e7237b6f42cd2f"],
+        [data-perk_id="6a438c6724e7237b6f42cd2e"],
+        [data-perk_id="6a589f195e5dfcaee905c73c"],
+        [data-perk_id="6a589f8d5e5dfcaee905c73e"]
     ) > .perk-details__image {
         height: 304px;
         max-height: 304px;
@@ -8273,7 +8393,19 @@ Expires {MonthAbbrev DD}" !important; */
         [data-perk_id="6a5f55e7cf45afa703fbcbe7"],
         [data-perk_id="6a5f55e7cf45afa703fbcbe8"],
         [data-perk_id="6a5f55e7cf45afa703fbcbe5"],
-        [data-perk_id="6a5f55e7cf45afa703fbcbe6"]
+        [data-perk_id="6a5f55e7cf45afa703fbcbe6"],
+        [data-perk_id="6a438c6724e7237b6f42cd32"],
+        [data-perk_id="6a438c6724e7237b6f42cd33"],
+        [data-perk_id="6a438c6724e7237b6f42cd34"],
+        [data-perk_id="6a438c6724e7237b6f42cd35"],
+        [data-perk_id="6a58a3775e5dfcaee905c741"],
+        [data-perk_id="6a58a3de35aa250e844c5b04"],
+        [data-perk_id="6a58a50acd99bae37305c73c"],
+        [data-perk_id="6a58a5fcb3a8e482594c5b05"],
+        [data-perk_id="6a438c6724e7237b6f42cd2f"],
+        [data-perk_id="6a438c6724e7237b6f42cd2e"],
+        [data-perk_id="6a589f195e5dfcaee905c73c"],
+        [data-perk_id="6a589f8d5e5dfcaee905c73e"]
     ) .perk-details__footer {
         text-align: left;
         margin-top: 18px !important;
@@ -8291,7 +8423,19 @@ Expires {MonthAbbrev DD}" !important; */
         [data-perk_id="6a5f55e7cf45afa703fbcbe7"],
         [data-perk_id="6a5f55e7cf45afa703fbcbe8"],
         [data-perk_id="6a5f55e7cf45afa703fbcbe5"],
-        [data-perk_id="6a5f55e7cf45afa703fbcbe6"]
+        [data-perk_id="6a5f55e7cf45afa703fbcbe6"],
+        [data-perk_id="6a438c6724e7237b6f42cd32"],
+        [data-perk_id="6a438c6724e7237b6f42cd33"],
+        [data-perk_id="6a438c6724e7237b6f42cd34"],
+        [data-perk_id="6a438c6724e7237b6f42cd35"],
+        [data-perk_id="6a58a3775e5dfcaee905c741"],
+        [data-perk_id="6a58a3de35aa250e844c5b04"],
+        [data-perk_id="6a58a50acd99bae37305c73c"],
+        [data-perk_id="6a58a5fcb3a8e482594c5b05"],
+        [data-perk_id="6a438c6724e7237b6f42cd2f"],
+        [data-perk_id="6a438c6724e7237b6f42cd2e"],
+        [data-perk_id="6a589f195e5dfcaee905c73c"],
+        [data-perk_id="6a589f8d5e5dfcaee905c73e"]
     )::before {
         top: 10px !important;
     }
@@ -8420,17 +8564,17 @@ margin-bottom: -25px;
     }
 }
 
-#zrl-frame-root :is(.streak-details-page, .perk-details-page) .zrl-page__breadcrumbs .zrl-breadcrumb__item:nth-child(2) {
+#zrl-frame-root .streak-details-page .zrl-page__breadcrumbs .zrl-breadcrumb__item:nth-child(2) {
   display: none !important;
 }
 
-#zrl-frame-root .perk-details-page .perk-details[data-perk_id="6a43897e24e7237b6f42cd0e"] main {
+#zrl-frame-root .perk-details-page .perk-details:is([data-perk_id="6a43897e24e7237b6f42cd0e"], [data-perk_id="6a438c6724e7237b6f42cd36"], [data-perk_id="6a438c6724e7237b6f42cd37"], [data-perk_id="6a58a15826f714fd95f6e7ed"], [data-perk_id="6a58a2f922e315898e05c73b"], [data-perk_id="6a589fe8e6f6962b324c5b03"], [data-perk_id="6a58a0fbd7529d9841f6e7ec"], [data-perk_id="6a438c6724e7237b6f42cd31"], [data-perk_id="6a438c6724e7237b6f42cd30"]) main {
     margin-top: -10px !important;
 }
 
 /* Tablet & Desktop (600px and up): Centered layout + 85px margin */
 @media (min-width: 600px) {
-    #zrl-frame-root .perk-details-page .perk-details[data-perk_id="6a43897e24e7237b6f42cd0e"] main {
+    #zrl-frame-root .perk-details-page .perk-details:is([data-perk_id="6a43897e24e7237b6f42cd0e"], [data-perk_id="6a438c6724e7237b6f42cd36"], [data-perk_id="6a438c6724e7237b6f42cd37"], [data-perk_id="6a58a15826f714fd95f6e7ed"], [data-perk_id="6a58a2f922e315898e05c73b"], [data-perk_id="6a589fe8e6f6962b324c5b03"], [data-perk_id="6a58a0fbd7529d9841f6e7ec"], [data-perk_id="6a438c6724e7237b6f42cd31"], [data-perk_id="6a438c6724e7237b6f42cd30"]) main {
         margin-top: 85px !important;
         text-align: center !important;
         display: flex !important;
@@ -8438,36 +8582,239 @@ margin-bottom: -25px;
         align-items: center !important;
     }
 
-    #zrl-frame-root .perk-details-page .perk-details[data-perk_id="6a43897e24e7237b6f42cd0e"] main .zrl-stack_base {
+    #zrl-frame-root .perk-details-page .perk-details:is([data-perk_id="6a43897e24e7237b6f42cd0e"], [data-perk_id="6a438c6724e7237b6f42cd36"], [data-perk_id="6a438c6724e7237b6f42cd37"], [data-perk_id="6a58a15826f714fd95f6e7ed"], [data-perk_id="6a58a2f922e315898e05c73b"], [data-perk_id="6a589fe8e6f6962b324c5b03"], [data-perk_id="6a58a0fbd7529d9841f6e7ec"], [data-perk_id="6a438c6724e7237b6f42cd31"], [data-perk_id="6a438c6724e7237b6f42cd30"]) main .zrl-stack_base {
         --curr-align: center !important;
         --curr-justify: center !important;
         align-items: center !important;
         text-align: center !important;
     }
 
-    #zrl-frame-root .perk-details-page .perk-details[data-perk_id="6a43897e24e7237b6f42cd0e"] main p {
+    #zrl-frame-root .perk-details-page .perk-details:is([data-perk_id="6a43897e24e7237b6f42cd0e"], [data-perk_id="6a438c6724e7237b6f42cd36"], [data-perk_id="6a438c6724e7237b6f42cd37"], [data-perk_id="6a58a15826f714fd95f6e7ed"], [data-perk_id="6a58a2f922e315898e05c73b"], [data-perk_id="6a589fe8e6f6962b324c5b03"], [data-perk_id="6a58a0fbd7529d9841f6e7ec"], [data-perk_id="6a438c6724e7237b6f42cd31"], [data-perk_id="6a438c6724e7237b6f42cd30"]) main p {
         text-align: center !important;
         margin-left: auto !important;
         margin-right: auto !important;
     }
 
-    #zrl-frame-root .perk-details-page .perk-details[data-perk_id="6a43897e24e7237b6f42cd0e"] main .perk-details__footer {
+    #zrl-frame-root .perk-details-page .perk-details:is([data-perk_id="6a43897e24e7237b6f42cd0e"], [data-perk_id="6a438c6724e7237b6f42cd36"], [data-perk_id="6a438c6724e7237b6f42cd37"], [data-perk_id="6a58a15826f714fd95f6e7ed"], [data-perk_id="6a58a2f922e315898e05c73b"], [data-perk_id="6a589fe8e6f6962b324c5b03"], [data-perk_id="6a58a0fbd7529d9841f6e7ec"], [data-perk_id="6a438c6724e7237b6f42cd31"], [data-perk_id="6a438c6724e7237b6f42cd30"]) main .perk-details__footer {
         display: flex !important;
         justify-content: center !important;
         width: 100% !important;
         text-align: center !important;
     }
 
-    #zrl-frame-root .perk-details-page .perk-details[data-perk_id="6a43897e24e7237b6f42cd0e"] #perk-confirm-btn {
+    #zrl-frame-root .perk-details-page .perk-details:is([data-perk_id="6a43897e24e7237b6f42cd0e"], [data-perk_id="6a438c6724e7237b6f42cd36"], [data-perk_id="6a438c6724e7237b6f42cd37"], [data-perk_id="6a58a15826f714fd95f6e7ed"], [data-perk_id="6a58a2f922e315898e05c73b"], [data-perk_id="6a589fe8e6f6962b324c5b03"], [data-perk_id="6a58a0fbd7529d9841f6e7ec"], [data-perk_id="6a438c6724e7237b6f42cd31"], [data-perk_id="6a438c6724e7237b6f42cd30"]) #perk-confirm-btn {
         margin: 0 auto !important;
         width: auto !important;
         min-width: 200px !important;
+        padding-left: 32px !important;
+        padding-right: 32px !important;
     }
 }
 
 /* Large Desktop (1026px and up): Keeps centering, only increases top margin */
 @media (min-width: 1026px) {
-    #zrl-frame-root .perk-details-page .perk-details[data-perk_id="6a43897e24e7237b6f42cd0e"] main {
+    #zrl-frame-root .perk-details-page .perk-details:is([data-perk_id="6a43897e24e7237b6f42cd0e"], [data-perk_id="6a438c6724e7237b6f42cd36"], [data-perk_id="6a438c6724e7237b6f42cd37"], [data-perk_id="6a58a15826f714fd95f6e7ed"], [data-perk_id="6a58a2f922e315898e05c73b"], [data-perk_id="6a589fe8e6f6962b324c5b03"], [data-perk_id="6a58a0fbd7529d9841f6e7ec"], [data-perk_id="6a438c6724e7237b6f42cd31"], [data-perk_id="6a438c6724e7237b6f42cd30"]) main {
         margin-top: 150px !important;
+    }
+}
+
+/* ===== MX breadcrumbs: streak reward pages (55956, Diego Herrera) ===== */
+/* Target: "Inicio / Tus recompensas por racha / Canjea tu recompensa".
+   Scope: Add-Ons and Shop detail pages, plus the claimed (success) view, which has no p[title].
+   Crumb 2: no longer hidden on reward pages (hide rule now covers .streak-details-page only); text from the "Tus recompensas por racha" rule above.
+   Crumb 3: text only, reward name -> "Canjea tu recompensa". */
+#zrl-frame-root .perk-details-page:has(p[title="Crédito para Add-Ons"]) .zrl-page__breadcrumbs .zrl-breadcrumb__item:nth-child(3) .zrl-button__label,
+#zrl-frame-root .perk-details-page:has(p[title="Descuento en IPSY Shop"]) .zrl-page__breadcrumbs .zrl-breadcrumb__item:nth-child(3) .zrl-button__label,
+#zrl-frame-root .perk-details-page:has(.perk-success__content) .zrl-page__breadcrumbs .zrl-breadcrumb__item:nth-child(3) .zrl-button__label {
+  font-size: 0 !important;
+  line-height: 0 !important;
+  color: transparent !important;
+}
+
+#zrl-frame-root .perk-details-page:has(p[title="Crédito para Add-Ons"]) .zrl-page__breadcrumbs .zrl-breadcrumb__item:nth-child(3) .zrl-button__label::after,
+#zrl-frame-root .perk-details-page:has(p[title="Descuento en IPSY Shop"]) .zrl-page__breadcrumbs .zrl-breadcrumb__item:nth-child(3) .zrl-button__label::after,
+#zrl-frame-root .perk-details-page:has(.perk-success__content) .zrl-page__breadcrumbs .zrl-breadcrumb__item:nth-child(3) .zrl-button__label::after {
+  content: "Canjea tu recompensa" !important;
+  font-size: 14px !important;
+  line-height: normal !important;
+  color: #5D5D5D !important;
+  font-family: "NeueEinstellung-Regular", "Neue Einstellung, NeueEinstellung-Regular", sans-serif !important;
+  font-weight: 400 !important;
+}
+
+html.ga-shop-claim,
+html.ga-shop-claim * {
+  opacity: 0 !important;
+}
+
+/* ============================================================================
+   ZD 56608, MX prod, Streak Rewards reward cards: dynamic heights (option 2).
+   Same change as MX staging (CSS drafts/IPSY-56608-v3-dynamic.css, reported
+   applied to MX staging 2026-11-12), with two differences:
+   - Desktop card minimum is 530px, not 492px (what MX prod renders today).
+   - No "Obtén ahora" label rule (staging item 5). That rule fixes the 55941
+     label swap, which MX prod does not have; on its plain label the
+     line-height: 0 could collapse the text.
+   Base file: BACKUPS/MX-prod/IPSY-MX-prod-2026-11-13.css (2026-11-13). Card rules in the MX prod and MX pre-prod
+   CSS are identical (they differ only in breadcrumb copy, 55956).
+   Paste at the END of the store CSS. CSS only: no JS change.
+   Approved: #ipsy2 2026-11-12, Diego 16:34 and Leslie 16:35 CST, option 2.
+   Draft only. Not tested on MX prod: tested on MX staging at 400px only.
+   ============================================================================ */
+
+
+/* 1. Grid rows stretch both cards to the taller one. */
+#zrl-frame-root .streak-details-page .streak-details__perks-container .perk-list {
+    align-items: stretch !important;
+}
+
+/* 2. Card height follows content; old fixed height becomes the minimum.
+   Desktop minimum 530px: both MX prod and MX pre-prod CSS set 492px in the
+   first copy of the base rules (~line 2562) and 530px in the second (~line
+   6459), and the later one wins. Staging v3 used 492px. */
+#zrl-frame-root .streak-details-page .perk-list__perk-card.zrl-card_base {
+    height: auto !important;
+    max-height: none !important;
+    min-height: 530px !important;
+}
+
+/* 3. Outer column fills the card. */
+#zrl-frame-root .streak-details-page .perk-list__perk-card > .zrl-stack_base.zrl-stack--orientation-vertical {
+    flex: 1 1 auto !important;
+    height: auto !important;
+    display: flex !important;
+    flex-direction: column !important;
+    box-sizing: border-box !important;
+}
+
+/* 4. Image never shrinks; text block grows; button pinned to the bottom. */
+#zrl-frame-root .streak-details-page .perk-list__perk-card > .zrl-stack_base > .perk-card__image-container {
+    flex: 0 0 auto !important;
+}
+/* height: auto is needed: the platform sets .zrl-stack_base { height: 100% }
+   (observed 2026-11-12, inline platform stylesheet), so without it the inner
+   stack took the outer column's full height and pushed the button 190px
+   below the card at 400px. */
+#zrl-frame-root .streak-details-page .perk-list__perk-card > .zrl-stack_base > .zrl-stack_base:not(.perk-card__image-container) {
+    flex: 1 0 auto !important;
+    height: auto !important;
+    min-height: 0 !important;
+}
+#zrl-frame-root .streak-details-page .perk-list__perk-card p.zrl-typography--variant-bodySm {
+    overflow: visible !important;
+}
+#zrl-frame-root .streak-details-page .perk-list__perk-card > .zrl-stack_base > .zrl-button_base {
+    flex: 0 0 auto !important;
+    margin-top: auto !important;
+}
+
+/* 6. Mobile: 360px minimum, square image, tighter padding. */
+@media (max-width: 649px) {
+    #zrl-frame-root .streak-details-page .perk-list__perk-card.zrl-card_base {
+        min-height: 360px !important;
+        overflow: visible !important;
+    }
+    #zrl-frame-root .streak-details-page .perk-list__perk-card > .zrl-stack_base.zrl-stack--orientation-vertical {
+        padding: 8px !important;
+        gap: 6px !important;
+    }
+    #zrl-frame-root .streak-details-page .perk-list__perk-card .perk-card__image-container {
+        width: 100% !important;
+        height: auto !important;
+        min-height: 0 !important;
+        aspect-ratio: 1 / 1 !important;
+    }
+    #zrl-frame-root .streak-details-page .perk-list__perk-card .perk-card__image {
+        width: 100% !important;
+        height: 100% !important;
+        object-fit: cover !important;
+    }
+}
+
+/* ============================================================================
+   MX prod parity with MX staging, 2026-11-13.
+   Brings to MX prod the CSS that MX staging has and MX prod doesn't, so the
+   Streak Rewards page looks the same on both. Requested by Iker after Leslie
+   flagged the "RECOMPENSA POR RACHA" badge still showing on MX prod.
+   Compared: BACKUPS/MX-staging/IPSY-MX-staging-2026-11-12.css (newest staging
+   copy) against BACKUPS/MX-prod/IPSY-MX-prod-2026-11-13.css (saved 08:51,
+   already includes the 56608 prod draft).
+   Paste at the END of the MX prod CSS, after the 56608 block.
+   Draft only: not on any store, not tested on MX prod.
+
+   Left out on purpose (differences that I think have no visible effect):
+   - Header copy "\A" vs "\A\A" (prod lines 1213, 3857): both files repeat
+     these rules later (lines 5110, 7757) with identical text, and the later
+     copy wins (inferred from cascade order).
+   - Tier card width 300px vs 275px (line 1626): both copies cap it with
+     max-width: 275px.
+   - Add-Ons credit copy (line 3524): one extra space.
+   ============================================================================ */
+
+
+/* 1. 55941 item 1 (staging 2026-11-03): hide the "RECOMPENSA POR RACHA" badge
+   on the streak page cards. Badge is ::after on .perk-card__image-container.
+   The badge on the reward detail page (.perk-details::before) is not touched. */
+#zrl-frame-root .streak-details-page .perk-list__perk-card .perk-card__image-container::after {
+    display: none !important;
+}
+
+
+/* 2. 55941 item 2: page header, "Tienes 30 días..." on its own line on
+   desktop. Copied as on staging. Note: the later desktop content rule (line
+   7757) has no line break in its text in either store, so this may have no
+   effect on prod or staging (inferred, not checked in a browser). */
+#zrl-frame-root .streak-details-page .zrl-page__body > div[data-streak_id] .zrl-stack_base p.zrl-typography--variant-bodyMd.zrl-typography--muted.zrl-typography--font-weight-thin::after {
+    white-space: pre-line !important;
+}
+
+
+/* 3. 55941 item 3: streak card CTA "Obtén recompensa" to "Obtén ahora".
+   The platform label is hidden (font-size 0) and replaced with ::after.
+   :not([disabled]):not([aria-disabled="true"]) keeps "Vencido" (prod PART 17
+   sets aria-disabled on expired cards) and "Bloqueado".
+   Known gap (staging too): a claimed card ("Abrir recompensa") would also
+   read "Obtén ahora". */
+#zrl-frame-root .streak-details-page .perk-list__perk-card #view-perk-btn:not([disabled]):not([aria-disabled="true"]) .zrl-button__label {
+    font-size: 0 !important;
+}
+#zrl-frame-root .streak-details-page .perk-list__perk-card #view-perk-btn:not([disabled]):not([aria-disabled="true"]) .zrl-button__label::after {
+    content: "Obtén ahora" !important;
+    display: inline !important;
+    font-size: 16px !important;
+}
+
+
+/* 4. 56608 item 5 (staging v3): centers the "Obtén ahora" text in the
+   button. Needed now that item 3 is here; without it the text rides up
+   against the top edge (seen on staging 2026-11-12, fixed with this rule). */
+#zrl-frame-root .streak-details-page .perk-list__perk-card #view-perk-btn:not([disabled]):not([aria-disabled="true"]) .zrl-button__label {
+    display: inline-flex !important;
+    align-items: center !important;
+    line-height: 0 !important;
+}
+#zrl-frame-root .streak-details-page .perk-list__perk-card #view-perk-btn:not([disabled]):not([aria-disabled="true"]) .zrl-button__label::after {
+    display: block !important;
+    line-height: 20px !important;
+}
+
+
+/* 5. 56105 (staging 2026-10-27): hide the Previous streaks section on the
+   streak page. Staging's comment says "same as US", but no US backup hides
+   it. Confirm IPSY wants this on prod before pasting; delete this item if not. */
+#zrl-frame-root .streak-details-page .streak-details__previous-runs {
+    display: none !important;
+}
+
+
+/* 6. "Redeem more" button spacing, as on staging: no top padding (prod has
+   5px 0 0 0 at lines 3648 and 7546) and no top margin from 600px up (prod
+   has 15px at line 7610). */
+#zrl-frame-root #redeem-more-btn {
+    padding: 0 !important;
+}
+@media (min-width: 600px) {
+    #zrl-frame-root #redeem-more-btn {
+        margin-top: 0px !important;
     }
 }

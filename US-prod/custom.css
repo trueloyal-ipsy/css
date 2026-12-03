@@ -7961,7 +7961,7 @@ Expires {MonthAbbrev DD}" !important; */
 }
 
 #zrl-frame-root .tier-header__heading[title="Icon"] + p.zrl-typography--variant-bodyMd::after {
-    content: "$500+ spend" !important;
+    content: "Spend $500+/Year" !important;
     color: #303030 !important;    
     font-size: 14px !important;    
     font-weight: 400 !important;  
@@ -8086,4 +8086,158 @@ Expires {MonthAbbrev DD}" !important; */
     border-radius: 12px !important;
     margin-top: -60px !important;
   }
+}
+
+.tier-carousel__tier-card .tier-header p.zrl-typography--variant-bodyMd {
+  visibility: hidden !important;
+  position: relative !important;
+  white-space: nowrap !important;
+}
+.tier-carousel__tier-card .tier-header p.zrl-typography--variant-bodyMd::after {
+  visibility: visible !important;
+  position: absolute !important;
+  left: 0;
+  top: 0;
+  white-space: nowrap !important;
+}
+.tier-carousel__tier-card[data-tier_id="zrl_silver"]   .tier-header p.zrl-typography--variant-bodyMd::after { content: "Spend $0\2013 74/Year"; }
+.tier-carousel__tier-card[data-tier_id="zrl_gold"]     .tier-header p.zrl-typography--variant-bodyMd::after { content: "Spend $75\2013 199/Year"; }
+.tier-carousel__tier-card[data-tier_id="zrl_platinum"] .tier-header p.zrl-typography--variant-bodyMd::after { content: "Spend $200\2013 499/Year"; }
+.tier-carousel__tier-card[data-tier_id="tier_8faca"]   .tier-header p.zrl-typography--variant-bodyMd::after { content: "Spend $500+/Year"; }
+
+/* ============================================================================
+   56508 + ZD 56608 dynamic card heights, US prod, 2026-11-30.
+   Rebased from CSS drafts/IPSY-56608-US-staging-2026-11-13.css (never applied to US)
+   on Iker's 11-30 pull: BACKUPS/US-prod/IPSY-US-prod-2026-11-30.css.
+   Same approach as MX (option 2, chosen by IPSY in #ipsy2 on 2026-11-12:
+   Diego 16:34, Leslie 16:35 "we don't want the text hidden in a scroll").
+   Why now: the JS draft JS drafts/IPSY-56508-US-prod-2026-11-30.js adds an "Earned {date}." line to the
+   card description; the fixed 492px card (overflow hidden) has no room for it.
+
+   Paste order for this store: 1) this block at the END of the store CSS, 2) the JS draft.
+   Draft only: not on any store, not tested on US.
+
+   Line refs checked against the 11-30 pull (same numbers in US prod and US staging):
+   - fixed 492px height/min/max: lines 6458-6460 (duplicate copy at 2562-2564), overflow hidden 6462
+   - mobile 360px: line 6409 (and 2513)
+   - base button margin-top: -15px: line 5086 (and 1190)
+   - desktop label ::after: line 6555; mobile image 5054; mobile padding 7767
+   - Previous-run selector dropped: US prod CSS has no Previous streaks (Mirror) rules.
+   ============================================================================ */
+
+/* 1. Cards in the same row stretch to the taller one (current streak; US prod has no Previous streaks styling). */
+#zrl-frame-root .streak-details-page .streak-details__perks-container .perk-list {
+    align-items: stretch !important;
+}
+
+/* 2. Card height follows content; old fixed height becomes the minimum.
+   Overrides height/max-height 492px (desktop) and height 360px (mobile). */
+#zrl-frame-root .streak-details-page .perk-list__perk-card.zrl-card_base {
+    height: auto !important;
+    max-height: none !important;
+    min-height: 492px !important;
+}
+@media (max-width: 649px) {
+    #zrl-frame-root .streak-details-page .perk-list__perk-card.zrl-card_base {
+        min-height: 360px !important;
+        overflow: visible !important;
+    }
+}
+
+/* 3. Outer column fills the card. */
+#zrl-frame-root .streak-details-page .perk-list__perk-card > .zrl-stack_base.zrl-stack--orientation-vertical {
+    flex: 1 1 auto !important;
+    height: auto !important;
+    display: flex !important;
+    flex-direction: column !important;
+    box-sizing: border-box !important;
+}
+
+/* 4. Image never shrinks; text block grows; button pinned to the bottom.
+   height: auto on the inner stack is needed because the platform sets
+   .zrl-stack_base { height: 100% } (observed on MX staging 2026-11-12):
+   without it the button was pushed 190px out of the card.
+   margin-top: auto on the button also replaces the base
+   margin-top: -15px (about line 5086), the same rule that made the button
+   overlap the text by 4px on MX mobile. */
+#zrl-frame-root .streak-details-page .perk-list__perk-card > .zrl-stack_base > .perk-card__image-container {
+    flex: 0 0 auto !important;
+}
+#zrl-frame-root .streak-details-page .perk-list__perk-card > .zrl-stack_base > .zrl-stack_base:not(.perk-card__image-container) {
+    flex: 1 0 auto !important;
+    height: auto !important;
+    min-height: 0 !important;
+}
+#zrl-frame-root .streak-details-page .perk-list__perk-card p.zrl-typography--variant-bodySm {
+    overflow: visible !important;
+}
+#zrl-frame-root .streak-details-page .perk-list__perk-card > .zrl-stack_base > .zrl-button_base {
+    flex: 0 0 auto !important;
+    margin-top: auto !important;
+}
+
+
+/* ============================================================================
+   56508, US-prod, 2026-11-30: IPSY Shop Discount reward detail page layout.
+   Copy of the MX prod block (BACKUPS/MX-prod/IPSY-MX-prod-2026-11-30.css lines
+   8571-8622, "Tablet & Desktop (600px and up): Centered layout"), keyed to this
+   store's own Shop Discount reward ids.
+   Why: the store's only centering rules for this page (US prod CSS lines
+   7896-7935) are keyed to 68dd08577b3e1b76bd4c50bb, a US staging id, so on US
+   prod they never match and the title, text and button sit on the left
+   (Iker's US prod screenshots 11-30, perk 69baa1c5329c5e8af77d2fe9).
+   Target: IPSY's design (mobile left aligned, full-width button; 600px and up
+   centered, button auto width), same as MX.
+   Ids from: JS PERK_SLOT 'shop' entries (8-month and 16-month) in BACKUPS/US-prod/IPSY-US-prod-2026-11-30.js lines 404-419.
+   Paste at the END of the store CSS. CSS only. Draft only: not on any store, not tested.
+   ============================================================================ */
+
+#zrl-frame-root .perk-details-page .perk-details:is([data-perk_id="69baa1c5329c5e8af77d2fe9"], [data-perk_id="69baa200329c5e8af77d2fec"], [data-perk_id="69baa2440fb257a0440a6c36"], [data-perk_id="69baa2a7329c5e8af77d2ff1"], [data-perk_id="69baa502329c5e8af77d3001"], [data-perk_id="69baa556329c5e8af77d3005"], [data-perk_id="69baa58e329c5e8af77d3007"], [data-perk_id="69baa5db0fb257a0440a6c40"]) main {
+    margin-top: -10px !important;
+}
+
+/* Tablet & Desktop (600px and up): centered layout */
+@media (min-width: 600px) {
+    #zrl-frame-root .perk-details-page .perk-details:is([data-perk_id="69baa1c5329c5e8af77d2fe9"], [data-perk_id="69baa200329c5e8af77d2fec"], [data-perk_id="69baa2440fb257a0440a6c36"], [data-perk_id="69baa2a7329c5e8af77d2ff1"], [data-perk_id="69baa502329c5e8af77d3001"], [data-perk_id="69baa556329c5e8af77d3005"], [data-perk_id="69baa58e329c5e8af77d3007"], [data-perk_id="69baa5db0fb257a0440a6c40"]) main {
+        margin-top: 85px !important;
+        text-align: center !important;
+        display: flex !important;
+        flex-direction: column !important;
+        align-items: center !important;
+    }
+
+    #zrl-frame-root .perk-details-page .perk-details:is([data-perk_id="69baa1c5329c5e8af77d2fe9"], [data-perk_id="69baa200329c5e8af77d2fec"], [data-perk_id="69baa2440fb257a0440a6c36"], [data-perk_id="69baa2a7329c5e8af77d2ff1"], [data-perk_id="69baa502329c5e8af77d3001"], [data-perk_id="69baa556329c5e8af77d3005"], [data-perk_id="69baa58e329c5e8af77d3007"], [data-perk_id="69baa5db0fb257a0440a6c40"]) main .zrl-stack_base {
+        --curr-align: center !important;
+        --curr-justify: center !important;
+        align-items: center !important;
+        text-align: center !important;
+    }
+
+    #zrl-frame-root .perk-details-page .perk-details:is([data-perk_id="69baa1c5329c5e8af77d2fe9"], [data-perk_id="69baa200329c5e8af77d2fec"], [data-perk_id="69baa2440fb257a0440a6c36"], [data-perk_id="69baa2a7329c5e8af77d2ff1"], [data-perk_id="69baa502329c5e8af77d3001"], [data-perk_id="69baa556329c5e8af77d3005"], [data-perk_id="69baa58e329c5e8af77d3007"], [data-perk_id="69baa5db0fb257a0440a6c40"]) main p {
+        text-align: center !important;
+        margin-left: auto !important;
+        margin-right: auto !important;
+    }
+
+    #zrl-frame-root .perk-details-page .perk-details:is([data-perk_id="69baa1c5329c5e8af77d2fe9"], [data-perk_id="69baa200329c5e8af77d2fec"], [data-perk_id="69baa2440fb257a0440a6c36"], [data-perk_id="69baa2a7329c5e8af77d2ff1"], [data-perk_id="69baa502329c5e8af77d3001"], [data-perk_id="69baa556329c5e8af77d3005"], [data-perk_id="69baa58e329c5e8af77d3007"], [data-perk_id="69baa5db0fb257a0440a6c40"]) main .perk-details__footer {
+        display: flex !important;
+        justify-content: center !important;
+        width: 100% !important;
+        text-align: center !important;
+    }
+
+    #zrl-frame-root .perk-details-page .perk-details:is([data-perk_id="69baa1c5329c5e8af77d2fe9"], [data-perk_id="69baa200329c5e8af77d2fec"], [data-perk_id="69baa2440fb257a0440a6c36"], [data-perk_id="69baa2a7329c5e8af77d2ff1"], [data-perk_id="69baa502329c5e8af77d3001"], [data-perk_id="69baa556329c5e8af77d3005"], [data-perk_id="69baa58e329c5e8af77d3007"], [data-perk_id="69baa5db0fb257a0440a6c40"]) #perk-confirm-btn {
+        margin: 0 auto !important;
+        width: auto !important;
+        min-width: 200px !important;
+        padding-left: 32px !important;
+        padding-right: 32px !important;
+    }
+}
+
+/* Large desktop (1026px and up): same centering, more top margin */
+@media (min-width: 1026px) {
+    #zrl-frame-root .perk-details-page .perk-details:is([data-perk_id="69baa1c5329c5e8af77d2fe9"], [data-perk_id="69baa200329c5e8af77d2fec"], [data-perk_id="69baa2440fb257a0440a6c36"], [data-perk_id="69baa2a7329c5e8af77d2ff1"], [data-perk_id="69baa502329c5e8af77d3001"], [data-perk_id="69baa556329c5e8af77d3005"], [data-perk_id="69baa58e329c5e8af77d3007"], [data-perk_id="69baa5db0fb257a0440a6c40"]) main {
+        margin-top: 150px !important;
+    }
 }

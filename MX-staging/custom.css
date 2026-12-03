@@ -1,5 +1,6 @@
 /* =============
-/* ==================x=========================================================== IPSY Rewards UI overrides ==============go=============================================================== */
+/* ==================x==========
+================================================= IPSY Rewards UI overrides ==============go=============================================================== */
 /* ============================================================================= Custom font: Neue Einstellung Black @import "https://api.tintup.com/v2/teams/:384661/fonts/:9179.css";
  ============================================================================= */
  @import url("https://api.tintup.com/v2/teams/384661/fonts/9228.css");
@@ -1210,7 +1211,7 @@
 }
 /* ========================================================================== 13. Streak details — text merge & cleanup ========================================================================== */
  .streak-details-page .zrl-page__body > div[data-streak_id] p.zrl-typography--variant-bodyMd.zrl-typography--muted::after {
-     content: "Por cada 4 meses consecutivos con una suscripción activa a IPSY, ganas una recompensa por racha, como descuentos en Add-Ons y en la tienda IPSY. \ATienes 30 días para canjear los descuentos de la tienda IPSY y 45 días para canjear los créditos de Add-Ons.";
+     content: "Por cada 4 meses consecutivos con una suscripción activa a IPSY, ganas una recompensa por racha, como descuentos en Add-Ons y en la tienda IPSY. \A\ATienes 30 días para canjear los descuentos de la tienda IPSY y 45 días para canjear los créditos de Add-Ons.";
      display: block;
      white-space: pre-line;
      font-size: 14px;
@@ -1623,8 +1624,8 @@
      font-size: 14px !important;
 }
  .tier-carousel__tier-card.zrl-carousel__slide.zrl-card_base {
-     width: 275px !important;
-     min-width: 275px !important;
+     width: 300px !important;
+     min-width: 300px !important;
      max-width: 275px !important;
      height: 302px !important;
 }
@@ -3521,7 +3522,7 @@ margin: 0 auto;
          text-align: left;
     }
      #zrl-frame-root .perk-details-page .perk-details:has(p[title="Crédito para Add-Ons"]) main::after{
-      content: "*El crédito no se puede aplicar a cargos de suscripción ni a compras en la tienda IPSY.\A\A Siempre activa tu crédito antes de comprar en Add-Ons para asegurarte de que se aplique al finalizar tu compra.\A ¿Los Add-Ons están abiertos actualmente? Activa tu crédito primero y después dirígete a Add-Ons.\A ¿Ya compraste este mes? Mientras tu crédito no haya vencido, lo aplicaremos automáticamente al siguiente mes.";
+      content: "*El crédito no se puede aplicar a cargos de suscripción ni a compras en la tienda IPSY. \A\A Siempre activa tu crédito antes de comprar en Add-Ons para asegurarte de que se aplique al finalizar tu compra.\A ¿Los Add-Ons están abiertos actualmente? Activa tu crédito primero y después dirígete a Add-Ons.\A ¿Ya compraste este mes? Mientras tu crédito no haya vencido, lo aplicaremos automáticamente al siguiente mes."\A  ;
          margin: 15px 0 0;
          max-width: none;
          text-align: left;
@@ -3645,7 +3646,7 @@ font-family: "NeueEinstellung-Regular", "Neue Einstellung, NeueEinstellung-Regul
      border-radius: 4px !important;
      border: none !important;
      height: 48px;
-     padding: 5px 0 0 0;
+     padding: 0;
      width: 100%;
      max-width: 400px;
 }
@@ -3758,7 +3759,7 @@ white-space: pre-line;
      color: transparent !important;
 }
  #zrl-frame-root .streak-details-page .zrl-page__breadcrumbs .zrl-breadcrumb__item button:not([disabled]) .zrl-button__label::after {
-     content: "Home" !important;
+     content: "Inicio" !important;
      font-size: 14px !important;
      line-height: 1.4 !important;
      font-weight: 400 !important;
@@ -3779,7 +3780,7 @@ white-space: pre-line;
      color: transparent !important;
 }
  #zrl-frame-root .streak-details-page .zrl-page__breadcrumbs .zrl-breadcrumb__item button:not([disabled]) .zrl-button__label::after {
-     content: "Home" !important;
+     content: "Inicio" !important;
      font-size: 14px !important;
      line-height: 1.4 !important;
      font-weight: 400 !important;
@@ -3854,7 +3855,7 @@ Expires {MonthAbbrev DD}" !important; */
          margin: 0 auto !important;
     }
      #zrl-frame-root .streak-details-page .zrl-page__body > div[data-streak_id] .zrl-stack_base p.zrl-typography--variant-bodyMd.zrl-typography--muted::after {
-     content: "Por cada 4 meses consecutivos con una suscripción activa a IPSY, ganas una recompensa por racha, como descuentos en Add-Ons y en la tienda IPSY. Tienes 30 días para canjear los descuentos de la tienda IPSY y 45 días para canjear los créditos de Add-Ons."!important;
+     content: "Por cada 4 meses consecutivos con una suscripción activa a IPSY, ganas una recompensa por racha, como descuentos en Add-Ons y en la tienda IPSY. \A\A Tienes 30 días para canjear los descuentos de la tienda IPSY y 45 días para canjear los créditos de Add-Ons."!important;
          display: block !important;
          font-family: "NeueEinstellung-Regular, NeueEinstellung-Regular", "Neue Einstellung, NeueEinstellung-Regular" !important;
          font-size: 16px !important;
@@ -7543,7 +7544,7 @@ font-family: "NeueEinstellung-Regular", "Neue Einstellung, NeueEinstellung-Regul
      border-radius: 4px !important;
      border: none !important;
      height: 48px;
-     padding: 5px 0 0 0;
+     padding: 0;
      width: 100%;
      max-width: 400px;
 margin-top: 10px;
@@ -7607,7 +7608,7 @@ white-space: pre-line;
          margin-top: -20px!important;
     }
      #redeem-more-btn {
-         margin-top: 15px;
+         margin-top: 0px !important;
          width: 307px!important;
     }
     /* Footer Disclaimer Text */
@@ -7658,7 +7659,7 @@ white-space: pre-line;
      color: transparent !important;
 }
  #zrl-frame-root .streak-details-page .zrl-page__breadcrumbs .zrl-breadcrumb__item button:not([disabled]) .zrl-button__label::after {
-     content: "Home" !important;
+     content: "Inicio" !important;
      font-size: 14px !important;
      line-height: 1.4 !important;
      font-weight: 400 !important;
@@ -7679,7 +7680,7 @@ white-space: pre-line;
      color: transparent !important;
 }
  #zrl-frame-root .streak-details-page .zrl-page__breadcrumbs .zrl-breadcrumb__item button:not([disabled]) .zrl-button__label::after {
-     content: "Home" !important;
+     content: "Inicio" !important;
      font-size: 14px !important;
      line-height: 1.4 !important;
      font-weight: 400 !important;
@@ -8420,7 +8421,7 @@ margin-bottom: -25px;
     }
 }
 
-#zrl-frame-root :is(.streak-details-page, .perk-details-page) .zrl-page__breadcrumbs .zrl-breadcrumb__item:nth-child(2) {
+#zrl-frame-root .streak-details-page .zrl-page__breadcrumbs .zrl-breadcrumb__item:nth-child(2) {
   display: none !important;
 }
 
@@ -8468,6 +8469,387 @@ margin-bottom: -25px;
 /* Large Desktop (1026px and up): Keeps centering, only increases top margin */
 @media (min-width: 1026px) {
     #zrl-frame-root .perk-details-page .perk-details[data-perk_id="6a43897e24e7237b6f42cd0e"] main {
+        margin-top: 150px !important;
+    }
+}
+
+/* ===== MX breadcrumbs: streak reward pages (55956, Diego Herrera) ===== */
+/* Target: "Inicio / Tus recompensas por racha / Canjea tu recompensa".
+   Scope: Add-Ons and Shop detail pages, plus the claimed (success) view, which has no p[title].
+   Crumb 2: no longer hidden on reward pages (hide rule now covers .streak-details-page only); text from the "Tus recompensas por racha" rule above.
+   Crumb 3: text only, reward name -> "Canjea tu recompensa". */
+#zrl-frame-root .perk-details-page:has(p[title="Crédito para Add-Ons"]) .zrl-page__breadcrumbs .zrl-breadcrumb__item:nth-child(3) .zrl-button__label,
+#zrl-frame-root .perk-details-page:has(p[title="Descuento en IPSY Shop"]) .zrl-page__breadcrumbs .zrl-breadcrumb__item:nth-child(3) .zrl-button__label,
+#zrl-frame-root .perk-details-page:has(.perk-success__content) .zrl-page__breadcrumbs .zrl-breadcrumb__item:nth-child(3) .zrl-button__label {
+  font-size: 0 !important;
+  line-height: 0 !important;
+  color: transparent !important;
+}
+
+#zrl-frame-root .perk-details-page:has(p[title="Crédito para Add-Ons"]) .zrl-page__breadcrumbs .zrl-breadcrumb__item:nth-child(3) .zrl-button__label::after,
+#zrl-frame-root .perk-details-page:has(p[title="Descuento en IPSY Shop"]) .zrl-page__breadcrumbs .zrl-breadcrumb__item:nth-child(3) .zrl-button__label::after,
+#zrl-frame-root .perk-details-page:has(.perk-success__content) .zrl-page__breadcrumbs .zrl-breadcrumb__item:nth-child(3) .zrl-button__label::after {
+  content: "Canjea tu recompensa" !important;
+  font-size: 14px !important;
+  line-height: normal !important;
+  color: #5D5D5D !important;
+  font-family: "NeueEinstellung-Regular", "Neue Einstellung, NeueEinstellung-Regular", sans-serif !important;
+  font-weight: 400 !important;
+}
+/* 56105 (2026-11-20): Previous streaks hide rule removed on MX staging, as told to IPSY on 11-12 (visible on staging for review). Prod keeps its hide rule. */
+
+
+
+
+html.ga-shop-claim,
+html.ga-shop-claim * {
+  opacity: 0 !important;
+}
+
+/* ============================================================================
+   ZD 55941, MX staging, 2026-11-03. Changes from the IPSY designer's notes
+   (Diego's DM, 2026-11-02), applied one by one with Iker.
+   Base: BACKUPS/MX-staging/IPSY-MX-staging-2026-11-03.css.
+   Paste at the END of the store CSS. Draft only until Iker applies it.
+   ============================================================================ */
+
+
+/* 1. Hide the "RECOMPENSA POR RACHA" badge on the streak page cards
+   (Tus recompensas por racha). Badge is ::after on .perk-card__image-container
+   (base file around lines 1165 and 5063). The badge on the reward detail page
+   (.perk-details::before) is not touched. */
+#zrl-frame-root .streak-details-page .perk-list__perk-card .perk-card__image-container::after {
+    display: none !important;
+}
+
+
+/* 2. Streak page header: "Tienes 30 días..." on its own line, after
+   "...y en la tienda IPSY." The content already holds \A\A, but the desktop
+   rule (base file line 3858, inside @media (min-width: 1000px)) sets
+   white-space: normal, which turns \A into a space. One more class
+   (.zrl-typography--font-weight-thin) so this wins over that rule. Copy
+   unchanged. Tested in Iker's browser 2026-11-03 at 1710px with a temporary
+   style (block height 87px to 138px), then removed. */
+#zrl-frame-root .streak-details-page .zrl-page__body > div[data-streak_id] .zrl-stack_base p.zrl-typography--variant-bodyMd.zrl-typography--muted.zrl-typography--font-weight-thin::after {
+    white-space: pre-line !important;
+}
+
+
+/* 3. Streak page card CTA "Obtén recompensa" to "Obtén ahora"
+   (#view-perk-btn on .perk-list__perk-card). The label text is the
+   platform's, so it is hidden (font-size 0) and replaced with ::after.
+   :not([disabled]):not([aria-disabled="true"]) keeps "Vencido" (the JS sets
+   aria-disabled and data-ga-expired-btn on expired cards) and should keep
+   "Bloqueado". content and display need !important because an existing
+   label ::after rule sets them to none. Tested in Iker's browser 2026-11-03
+   at 1710px with a temporary style, then removed: Add-Ons card read
+   "Obtén ahora", expired Shop card still "Vencido".
+   Gap: a claimed card ("Abrir recompensa", seen once at 14:20Z) has no
+   attribute CSS can tell apart, so it would also read "Obtén ahora".
+   The reward detail page button (Leslie's note) is a separate element. */
+#zrl-frame-root .streak-details-page .perk-list__perk-card #view-perk-btn:not([disabled]):not([aria-disabled="true"]) .zrl-button__label {
+    font-size: 0 !important;
+}
+#zrl-frame-root .streak-details-page .perk-list__perk-card #view-perk-btn:not([disabled]):not([aria-disabled="true"]) .zrl-button__label::after {
+    content: "Obtén ahora" !important;
+    display: inline !important;
+    font-size: 16px !important;
+}
+
+/* ============================================================================
+   ZD 56608, MX staging, Streak Rewards reward cards. v3: dynamic heights.
+   Alternative to IPSY-56608.css (v2, scroll area). Use one or the other.
+   Base file: BACKUPS/MX-staging/IPSY-MX-staging-2026-11-12.css.
+   Paste at the END of the store CSS. CSS only: no JS change.
+   Draft only: not on any store.
+
+   CHOSEN OPTION. #ipsy2 thread of 2026-11-12 (ts 1794512845.617579):
+   Iker offered a mobile scroll area (16:03, 16:13) or the height change
+   "360 > 442" (16:31, screenshot F0CH4P6M9AP). Diego 16:34 "I liked the
+   option #2"; Leslie 16:35 "Yes option 2 (we don't want the text hidden in
+   a scroll)". Eesha 15:50 had asked for dynamic/responsive card heights.
+
+   Tested 2026-11-12, live MX staging widget, Iker's tab, DevTools 400px,
+   injected in the tab only (observed): both cards 442px, image 147x147,
+   full description shown, buttons level and inside the card (9px spare),
+   6px / 26px text-to-button gap, "Obtén ahora" label centered.
+   NOT tested at desktop width.
+
+   Idea: no scroll. Each card grows to fit its full description. The
+   existing fixed heights (492px desktop, 360px mobile) become minimums, so
+   short cards look as they do today. Cards in the same grid row stretch to
+   the tallest one, and the button sits at the bottom of each card, so the
+   two buttons in a row line up.
+
+   Card structure (observed 2026-11-12 on live MX staging):
+     .perk-list__perk-card
+       > .zrl-stack_base.zrl-stack--orientation-vertical      (outer column)
+           > .perk-card__image-container
+           > .zrl-stack_base.zrl-stack--orientation-vertical  (inner: title + description)
+           > button.zrl-button_base (#view-perk-btn)
+   ============================================================================ */
+
+/* 1. Grid rows stretch both cards to the taller one. */
+#zrl-frame-root .streak-details-page .streak-details__perks-container .perk-list {
+    align-items: stretch !important;
+}
+
+/* 2. Card height follows content; old fixed height becomes the minimum. */
+#zrl-frame-root .streak-details-page .perk-list__perk-card.zrl-card_base {
+    height: auto !important;
+    max-height: none !important;
+    min-height: 492px !important;
+}
+
+/* 3. Outer column fills the card. */
+#zrl-frame-root .streak-details-page .perk-list__perk-card > .zrl-stack_base.zrl-stack--orientation-vertical {
+    flex: 1 1 auto !important;
+    height: auto !important;
+    display: flex !important;
+    flex-direction: column !important;
+    box-sizing: border-box !important;
+}
+
+/* 4. Image never shrinks; text block grows; button pinned to the bottom. */
+#zrl-frame-root .streak-details-page .perk-list__perk-card > .zrl-stack_base > .perk-card__image-container {
+    flex: 0 0 auto !important;
+}
+/* height: auto is needed: the platform sets .zrl-stack_base { height: 100% }
+   (observed 2026-11-12, inline platform stylesheet), so without it the inner
+   stack took the outer column's full height and pushed the button 190px
+   below the card at 400px. */
+#zrl-frame-root .streak-details-page .perk-list__perk-card > .zrl-stack_base > .zrl-stack_base:not(.perk-card__image-container) {
+    flex: 1 0 auto !important;
+    height: auto !important;
+    min-height: 0 !important;
+}
+#zrl-frame-root .streak-details-page .perk-list__perk-card p.zrl-typography--variant-bodySm {
+    overflow: visible !important;
+}
+#zrl-frame-root .streak-details-page .perk-list__perk-card > .zrl-stack_base > .zrl-button_base {
+    flex: 0 0 auto !important;
+    margin-top: auto !important;
+}
+
+/* 5. "Obtén ahora" label centered (same as v2 item 7, tested 2026-11-12). */
+#zrl-frame-root .streak-details-page .perk-list__perk-card #view-perk-btn:not([disabled]):not([aria-disabled="true"]) .zrl-button__label {
+    display: inline-flex !important;
+    align-items: center !important;
+    line-height: 0 !important;
+}
+#zrl-frame-root .streak-details-page .perk-list__perk-card #view-perk-btn:not([disabled]):not([aria-disabled="true"]) .zrl-button__label::after {
+    display: block !important;
+    line-height: 20px !important;
+}
+
+/* 6. Mobile: 360px minimum, square image, tighter padding. */
+@media (max-width: 649px) {
+    #zrl-frame-root .streak-details-page .perk-list__perk-card.zrl-card_base {
+        min-height: 360px !important;
+        overflow: visible !important;
+    }
+    #zrl-frame-root .streak-details-page .perk-list__perk-card > .zrl-stack_base.zrl-stack--orientation-vertical {
+        padding: 8px !important;
+        gap: 6px !important;
+    }
+    #zrl-frame-root .streak-details-page .perk-list__perk-card .perk-card__image-container {
+        width: 100% !important;
+        height: auto !important;
+        min-height: 0 !important;
+        aspect-ratio: 1 / 1 !important;
+    }
+    #zrl-frame-root .streak-details-page .perk-list__perk-card .perk-card__image {
+        width: 100% !important;
+        height: 100% !important;
+        object-fit: cover !important;
+    }
+}
+
+/* 56105 (2026-11-20): Previous streaks styling copied 1:1 from US staging (Mirror block, US staging CSS lines 8093 to 8216) */
+/* =====================================================================
+   IPSY · Previous streaks — "Mirror"
+   Reward cards in past runs behave exactly like the current-run cards.
+   Card size, image, badge and button already come from IPSY's unscoped
+   .streak-details-page .perk-list__perk-card rules. The only IPSY rules
+   that miss past runs are the ones scoped to .streak-details__perks-container
+   (grid + description); they are copied 1:1 below for .streak-details__previous-run.
+   Every selector here includes .streak-details__previous-run(s), so the
+   current-run cards are not touched.
+   ===================================================================== */
+
+/* ---------- Section header: "Previous streaks (N)" ----------
+   Fonts: the exact family strings IPSY uses for the card title (bold)
+   and card description (regular), so the names match their @font-face. */
+#zrl-frame-root .streak-details-page .streak-details__previous-runs > .zrl-stack_base:has(> .divider) {
+  display: none !important;
+}
+#zrl-frame-root .streak-details-page .streak-details__previous-runs-toggle {
+  display: flex !important;
+  align-items: center !important;
+  justify-content: space-between !important;
+  width: 100% !important;
+  margin: 24px 0 8px !important;
+  padding: 16px 0 !important;
+  background: none !important;
+  border: 0 !important;
+  border-top: 1px solid #dcdcdc !important;
+  color: #303030 !important;
+  cursor: pointer !important;
+}
+#zrl-frame-root .streak-details-page .streak-details__previous-runs-toggle p {
+  margin: 0 !important;
+  font-family: "NeueEinstellung-Bold, NeueEinstellung-Bold", "Neue Einstellung Bold, Neue Einstellung Bold" !important;
+  font-size: 18px !important;
+  line-height: 1.3 !important;
+  font-weight: 700 !important;
+  color: #303030 !important;
+}
+
+/* ---------- Run header: icon + "Broken" + dates · reached N ---------- */
+#zrl-frame-root .streak-details-page .streak-details__previous-run {
+  padding: 8px 0 32px !important;
+}
+#zrl-frame-root .streak-details-page .streak-details__previous-run > .zrl-stack--orientation-horizontal:not(.perk-list) {
+  display: flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  gap: 10px !important;
+  padding: 0 !important;
+  margin: 0 0 16px !important;
+}
+#zrl-frame-root .streak-details-page .streak-details__previous-run .streak-details__chip-image-container svg {
+  display: block !important;
+  width: 28px !important;
+  height: 28px !important;
+}
+#zrl-frame-root .streak-details-page .streak-details__previous-run > .zrl-stack--orientation-horizontal:not(.perk-list) .zrl-stack--orientation-vertical {
+  gap: 2px !important;
+  padding: 0 !important;
+}
+/* IPSY hides every muted bodySm under div[data-streak_id]; show it again for the run header */
+#zrl-frame-root .streak-details-page .streak-details__previous-run > .zrl-stack--orientation-horizontal:not(.perk-list) p {
+  display: block !important;
+  margin: 0 !important;
+  font-size: 14px !important;
+  line-height: 1.4 !important;
+  color: #303030 !important;
+}
+#zrl-frame-root .streak-details-page .streak-details__previous-run > .zrl-stack--orientation-horizontal:not(.perk-list) p.zrl-typography--font-weight-bold {
+  font-family: "NeueEinstellung-Bold, NeueEinstellung-Bold", "Neue Einstellung Bold, Neue Einstellung Bold" !important;
+  font-weight: 700 !important;
+}
+#zrl-frame-root .streak-details-page .streak-details__previous-run > .zrl-stack--orientation-horizontal:not(.perk-list) p.zrl-typography--muted {
+  font-family: "NeueEinstellung-Regular, NeueEinstellung-Regular", "Neue Einstellung, NeueEinstellung-Regular" !important;
+  font-weight: 400 !important;
+  color: #5d5d5d !important;
+}
+
+/* ---------- Cards: copies of IPSY's .streak-details__perks-container rules ---------- */
+
+/* mobile — mirrors ".streak-details__perks-container .perk-list" (grid 2 × 165px) */
+#zrl-frame-root .streak-details-page .streak-details__previous-run .perk-list {
+  display: grid !important;
+  grid-template-columns: repeat(2, 165px) !important;
+  justify-content: center !important;
+  gap: 16px !important;
+}
+/* mobile — mirrors the current-run card description */
+#zrl-frame-root .streak-details-page .streak-details__previous-run .perk-list__perk-card p.zrl-typography--variant-bodySm {
+  display: block !important;
+  font-size: 14px !important;
+  line-height: 1.4 !important;
+  color: #5D5D5D !important;
+  font-weight: 400 !important;
+  margin-top: 0.25rem !important;
+  opacity: 1 !important;
+}
+
+/* >= 650px — mirrors grid 2 × 305px and description 16px */
+@media (min-width: 650px) {
+  #zrl-frame-root .streak-details-page .streak-details__previous-run .perk-list {
+    display: grid !important;
+    grid-template-columns: repeat(2, 305px) !important;
+    justify-content: center !important;
+    gap: 32px !important;
+  }
+  #zrl-frame-root .streak-details-page .streak-details__previous-run .perk-list__perk-card p.zrl-typography--variant-bodySm {
+    display: block !important;
+    font-size: 16px !important;
+    line-height: 1.45 !important;
+    color: #5D5D5D !important;
+    font-weight: 400 !important;
+    margin-top: 10px !important;
+    opacity: 1 !important;
+  }
+}
+
+/* >= 800px — mirrors description 16px / 400 */
+@media (min-width: 800px) {
+  #zrl-frame-root .streak-details-page .streak-details__previous-run .perk-list__perk-card p.zrl-typography--variant-bodySm {
+    font-size: 16px !important;
+    font-weight: 400 !important;
+  }
+}
+
+/* ============================================================================
+   56508, MX-staging, 2026-11-30: Descuento en IPSY Shop reward detail page layout.
+   Copy of the MX prod block (BACKUPS/MX-prod/IPSY-MX-prod-2026-11-30.css lines
+   8571-8622), keyed to the 4 MX staging Shop reward ids from JS PERK_SLOT
+   (BACKUPS/MX-staging/IPSY-MX-staging-2026-11-30.js lines 549-554).
+   Why: MX staging centers only 6a43897e24e7237b6f42cd0e (CSS lines 8428-8471,
+   without the button side padding MX prod has); 6a5f55e7cf45afa703fbcbe3 only
+   has older partial rules, and 6a43897e24e7237b6f42cd0f / 6a5f55e7cf45afa703fbcbe4
+   have none. This block covers all 4 and matches MX prod.
+   Paste at the END of the store CSS. CSS only. Draft only: not on any store, not tested.
+   ============================================================================ */
+
+
+#zrl-frame-root .perk-details-page .perk-details:is([data-perk_id="6a43897e24e7237b6f42cd0e"], [data-perk_id="6a43897e24e7237b6f42cd0f"], [data-perk_id="6a5f55e7cf45afa703fbcbe3"], [data-perk_id="6a5f55e7cf45afa703fbcbe4"]) main {
+    margin-top: -10px !important;
+}
+
+/* Tablet & Desktop (600px and up): centered layout */
+@media (min-width: 600px) {
+    #zrl-frame-root .perk-details-page .perk-details:is([data-perk_id="6a43897e24e7237b6f42cd0e"], [data-perk_id="6a43897e24e7237b6f42cd0f"], [data-perk_id="6a5f55e7cf45afa703fbcbe3"], [data-perk_id="6a5f55e7cf45afa703fbcbe4"]) main {
+        margin-top: 85px !important;
+        text-align: center !important;
+        display: flex !important;
+        flex-direction: column !important;
+        align-items: center !important;
+    }
+
+    #zrl-frame-root .perk-details-page .perk-details:is([data-perk_id="6a43897e24e7237b6f42cd0e"], [data-perk_id="6a43897e24e7237b6f42cd0f"], [data-perk_id="6a5f55e7cf45afa703fbcbe3"], [data-perk_id="6a5f55e7cf45afa703fbcbe4"]) main .zrl-stack_base {
+        --curr-align: center !important;
+        --curr-justify: center !important;
+        align-items: center !important;
+        text-align: center !important;
+    }
+
+    #zrl-frame-root .perk-details-page .perk-details:is([data-perk_id="6a43897e24e7237b6f42cd0e"], [data-perk_id="6a43897e24e7237b6f42cd0f"], [data-perk_id="6a5f55e7cf45afa703fbcbe3"], [data-perk_id="6a5f55e7cf45afa703fbcbe4"]) main p {
+        text-align: center !important;
+        margin-left: auto !important;
+        margin-right: auto !important;
+    }
+
+    #zrl-frame-root .perk-details-page .perk-details:is([data-perk_id="6a43897e24e7237b6f42cd0e"], [data-perk_id="6a43897e24e7237b6f42cd0f"], [data-perk_id="6a5f55e7cf45afa703fbcbe3"], [data-perk_id="6a5f55e7cf45afa703fbcbe4"]) main .perk-details__footer {
+        display: flex !important;
+        justify-content: center !important;
+        width: 100% !important;
+        text-align: center !important;
+    }
+
+    #zrl-frame-root .perk-details-page .perk-details:is([data-perk_id="6a43897e24e7237b6f42cd0e"], [data-perk_id="6a43897e24e7237b6f42cd0f"], [data-perk_id="6a5f55e7cf45afa703fbcbe3"], [data-perk_id="6a5f55e7cf45afa703fbcbe4"]) #perk-confirm-btn {
+        margin: 0 auto !important;
+        width: auto !important;
+        min-width: 200px !important;
+        padding-left: 32px !important;
+        padding-right: 32px !important;
+    }
+}
+
+/* Large desktop (1026px and up): same centering, more top margin */
+@media (min-width: 1026px) {
+    #zrl-frame-root .perk-details-page .perk-details:is([data-perk_id="6a43897e24e7237b6f42cd0e"], [data-perk_id="6a43897e24e7237b6f42cd0f"], [data-perk_id="6a5f55e7cf45afa703fbcbe3"], [data-perk_id="6a5f55e7cf45afa703fbcbe4"]) main {
         margin-top: 150px !important;
     }
 }

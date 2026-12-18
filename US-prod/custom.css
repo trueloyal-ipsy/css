@@ -8163,6 +8163,12 @@ Expires {MonthAbbrev DD}" !important; */
 #zrl-frame-root .streak-details-page .perk-list__perk-card > .zrl-stack_base > .perk-card__image-container {
     flex: 0 0 auto !important;
 }
+
+@media (max-width: 649px) {
+    #zrl-frame-root .streak-details-page .perk-list__perk-card > .zrl-stack_base > .perk-card__image-container {
+        height: auto !important;
+    }
+}
 #zrl-frame-root .streak-details-page .perk-list__perk-card > .zrl-stack_base > .zrl-stack_base:not(.perk-card__image-container) {
     flex: 1 0 auto !important;
     height: auto !important;

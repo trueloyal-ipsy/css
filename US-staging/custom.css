@@ -1100,7 +1100,7 @@
      margin: 0 !important;
 }
  .streak-details-page .zrl-page__body > div[data-streak_id] p.zrl-typography--variant-bodyMd.zrl-typography--muted::after {
-     content: "Every 4 consecutive months you keep an active IPSY subscription earns you 1 streak reward. \A\AYou have 30 days to redeem IPSY Shop discounts and 45 days to redeem Add-Ons credits after you earn them.";
+     content: "Every 4 consecutive months you keep an active IPSY subscription earns you 1 streak reward. ";
      display: block;
      font-size: 14px;
      line-height: 1.5;
@@ -8304,6 +8304,12 @@ html.ga-shop-claim * {
 #zrl-frame-root .streak-details-page .perk-list__perk-card > .zrl-stack_base > .perk-card__image-container {
     flex: 0 0 auto !important;
 }
+@media (max-width: 649px) {
+    #zrl-frame-root .streak-details-page .perk-list__perk-card > .zrl-stack_base > .perk-card__image-container {
+        height: auto !important;
+    }
+}
+
 #zrl-frame-root .streak-details-page .perk-list__perk-card > .zrl-stack_base > .zrl-stack_base:not(.perk-card__image-container) {
     flex: 1 0 auto !important;
     height: auto !important;
@@ -8381,4 +8387,8 @@ html.ga-shop-claim * {
     #zrl-frame-root .perk-details-page .perk-details:is([data-perk_id="68dd08577b3e1b76bd4c50bb"], [data-perk_id="690b77aa398ff48601b99169"], [data-perk_id="6939c06ca4eb4070d034e27f"], [data-perk_id="693abc34735f970f5c04dcd8"]) main {
         margin-top: 150px !important;
     }
+}
+
+#zrl-frame-root .streak-details-page .zrl-page__body > div[data-streak_id] .zrl-stack_base p.zrl-typography--variant-bodyMd.zrl-typography--muted::after {
+  content: "Every 4 consecutive months you keep an active IPSY subscription earns you 1 streak reward." !important;
 }

@@ -8853,3 +8853,8 @@ html.ga-shop-claim * {
         margin-top: 150px !important;
     }
 }
+
+/* Streak Rewards: remove "Tienes 30 días para canjear..." copy */
+#zrl-frame-root .streak-details-page .zrl-page__body > div[data-streak_id] .zrl-stack_base p.zrl-typography--variant-bodyMd.zrl-typography--muted::after {
+  content: "Por cada 4 meses consecutivos con una suscripción activa a IPSY, ganas una recompensa por racha, como descuentos en Add-Ons y en la tienda IPSY." !important;
+}

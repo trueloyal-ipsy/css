@@ -8247,3 +8247,8 @@ Expires {MonthAbbrev DD}" !important; */
         margin-top: 150px !important;
     }
 }
+
+/* Streak Rewards: remove "You have 30 days to redeem..." copy */
+#zrl-frame-root .streak-details-page .zrl-page__body > div[data-streak_id] .zrl-stack_base p.zrl-typography--variant-bodyMd.zrl-typography--muted::after {
+  content: "Every 4 consecutive months you keep an active IPSY subscription earns you 1 streak reward." !important;
+}
